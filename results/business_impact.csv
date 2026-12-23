@@ -1,0 +1,4 @@
+Model,Alerts,False alerts,Missed frauds,"Fraud caught, EUR","Fraud missed, EUR"
+Logistic Regression,84,14,25,9997.630000000001,4768.68
+Decision Tree,83,13,25,10092.76,4673.55
+Random Forest,78,6,23,10954.71,3811.6

@@ -1,0 +1,4 @@
+Model,Best parameters,CV PR-AUC,CV std
+Logistic Regression,{'logisticregression__C': 0.1},0.7489239689288679,0.03448741256829393
+Decision Tree,"{'max_depth': 8, 'min_samples_leaf': 10}",0.7336052762217794,0.04925565363972719
+Random Forest,{'min_samples_leaf': 1},0.8349433992036275,0.021962755107572035
